@@ -24,7 +24,7 @@ public class HelloWorldController {
     }
 
     // http://localhost:8080/hello?name=민서
-    @GetMapping("/hello")
+    @GetMapping("/hello1")
     public String helloName(@RequestParam("name") String name) {
         return "반갑습니다, " + name + "님!";
     }
