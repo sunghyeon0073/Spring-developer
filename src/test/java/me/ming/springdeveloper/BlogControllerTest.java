@@ -1,6 +1,7 @@
 package me.ming.springdeveloper;
 
-import org.junit.jupiter.api.AfterEach;
+import me.ming.springdeveloper.dao.Article;
+import me.ming.springdeveloper.repository.BlogRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -19,7 +20,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 @SpringBootTest
 @AutoConfigureMockMvc
-class TestControllerTest {
+class BlogControllerTest {
+
     @Autowired
     protected MockMvc mockMvc;
 
@@ -27,32 +29,35 @@ class TestControllerTest {
     private WebApplicationContext context;
 
     @Autowired
-    private TestRepository testRepository;
+    private BlogRepository blogRepository;
 
     @BeforeEach
-    public void MockMvcSetup() {
-        // 실제 스프링 웹 컨텍스를 사용해 MockMvc 테스트 환경을 초기화한다.
-        mockMvc = MockMvcBuilders.webAppContextSetup(context).build();
+    public void mockMvcSetUp() {
+        this.mockMvc = MockMvcBuilders.webAppContextSetup(context)
+                .build();
+        blogRepository.deleteAll();
     }
 
-    @DisplayName("getAllMembers: 멤버 조회에 성공한다.")
+    @DisplayName("블로그 글 목록 조회에 성공한다.")
     @Test
-    public void getAllMembers() throws Exception {
-        // given(데이터 준비)
-        Member savedMember = testRepository.save(new Member("홍길동"));
+    public void findAllArticles() throws Exception {
+        // given
+        final String url = "/api/articles";
+        final String title = "title";
+        final String content = "content";
 
-        // when(기능 실행)
-        final ResultActions result =  mockMvc.perform(get("/test").accept(MediaType.APPLICATION_JSON));
+        blogRepository.save(Article.builder()
+                .title(title)
+                .content(content)
+                .build());
 
-        // then(결과 검증)
-        result.andExpect(status().isOk())
-                .andExpect(jsonPath("$[0].id").value(savedMember.getId()))
-                .andExpect(jsonPath("$[0].name").value(savedMember.getName()));
+        // when
+        final ResultActions resultActions = mockMvc.perform(get(url)
+                .accept(MediaType.APPLICATION_JSON));
+
+        resultActions
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$[0].title").value(title))
+                .andExpect(jsonPath("$[0].content").value(content));
     }
-
-    @AfterEach
-    public void cleanUp() {
-        testRepository.deleteAll();
-    }
-
 }
