@@ -4,43 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cddedc20-3d58-4f9d-9c73-6b8b329878c9" name="변경" comment="JPARepository 실습 및 테스트 코드 추가">
-      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/AndroidProjectSystem.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/controller/BlogController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dao/Article.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dto/AddArticleRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dto/ArticleResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dto/UpdateArticleRequest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/repository/BlogRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/service/BlogService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/data.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/me/ming/springdeveloper/BlogApiControllerTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/me/ming/springdeveloper/BlogControllerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="cddedc20-3d58-4f9d-9c73-6b8b329878c9" name="변경" comment="블로그 API(CRUD) 구현">
+      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/controller/BlogViewController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/controller/ExampleController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dto/ArticleViewResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/static/js/article.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/article.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/articleList.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/example.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/newArticle.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/HelloWorldController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/Member.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/MemberRepository.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/QuizController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/Student.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/TestController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/TestRepository.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/TestService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/backup/data.sql" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/static/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/JUnitCycleTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/JUnitQuiz.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/JUnitTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/me/ming/springdeveloper/HelloTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/me/ming/springdeveloper/MemberRepositoryTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/me/ming/springdeveloper/QuizControllerTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/me/ming/springdeveloper/TestControllerTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/application.yml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/insert-members.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/SpringBootDeveloperApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/SpringBootDeveloperApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dao/Article.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dao/Article.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dto/ArticleResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dto/ArticleResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/data.sql" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data.sql" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -68,18 +46,19 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="JUnit5 Test Class" />
         <option value="Interface" />
         <option value="Kotlin Class" />
         <option value="Class" />
+        <option value="HTML File" />
+        <option value="JavaScript File" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="chapter5" />
+        <entry key="$PROJECT_DIR$" value="chapter6" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -144,7 +123,7 @@
     &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
     &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
     &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;chapter6&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;chapter7&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
@@ -161,6 +140,7 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\YJU\IdeaProjects\springboot-developer\src\main\resources\static\js" />
       <recent name="C:\Users\YJU\IdeaProjects\springboot-developer\src\main\resources\backup" />
     </key>
     <key name="CreateTestDialog.Recents.Supers">
@@ -170,7 +150,7 @@
       <recent name="me.ming.springdeveloper" />
     </key>
   </component>
-  <component name="RunManager" selected="Gradle.BlogApiControllerTest">
+  <component name="RunManager" selected="Spring Boot.SpringBootDeveloperApplication">
     <configuration name="BlogApiControllerTest" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -294,8 +274,8 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Gradle.BlogApiControllerTest" />
         <item itemvalue="Spring Boot.SpringBootDeveloperApplication" />
+        <item itemvalue="Gradle.BlogApiControllerTest" />
         <item itemvalue="Gradle.BlogControllerTest" />
         <item itemvalue="Gradle.MemberRepositoryTest" />
         <item itemvalue="Gradle.HelloTest" />
@@ -344,6 +324,19 @@
       <workItem from="1776235979055" duration="13000" />
       <workItem from="1776304819767" duration="6578000" />
       <workItem from="1776326120922" duration="5000" />
+      <workItem from="1776751833817" duration="5489000" />
+      <workItem from="1776757691293" duration="25000" />
+      <workItem from="1776817591253" duration="1772000" />
+      <workItem from="1776909988312" duration="6178000" />
+      <workItem from="1776923911465" duration="513000" />
+      <workItem from="1777355792946" duration="1377000" />
+      <workItem from="1777445101341" duration="304000" />
+      <workItem from="1778119001888" duration="6934000" />
+      <workItem from="1778565483588" duration="6349000" />
+      <workItem from="1778724501551" duration="6394000" />
+      <workItem from="1779165974749" duration="484000" />
+      <workItem from="1779166469549" duration="7909000" />
+      <workItem from="1779775371741" duration="2101000" />
     </task>
     <task id="LOCAL-00001" summary="init: Spring Boot project setup, controller test">
       <option name="closed" value="true" />
@@ -377,7 +370,15 @@
       <option name="project" value="LOCAL" />
       <updated>1775100244461</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="블로그 API(CRUD) 구현">
+      <option name="closed" value="true" />
+      <created>1776751946708</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1776751946708</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -399,6 +400,7 @@
     <MESSAGE value="spring JPA, h2, lombok, data.sql, application.yml, Member" />
     <MESSAGE value="JUnit 테스트 실습 코드 추가" />
     <MESSAGE value="JPARepository 실습 및 테스트 코드 추가" />
-    <option name="LAST_COMMIT_MESSAGE" value="JPARepository 실습 및 테스트 코드 추가" />
+    <MESSAGE value="블로그 API(CRUD) 구현" />
+    <option name="LAST_COMMIT_MESSAGE" value="블로그 API(CRUD) 구현" />
   </component>
 </project>
