@@ -4,21 +4,20 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cddedc20-3d58-4f9d-9c73-6b8b329878c9" name="변경" comment="블로그 API(CRUD) 구현">
-      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/controller/BlogViewController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/controller/ExampleController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dto/ArticleViewResponse.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/static/js/article.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/article.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/articleList.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/example.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/newArticle.html" afterDir="false" />
+    <list default="true" id="cddedc20-3d58-4f9d-9c73-6b8b329878c9" name="변경" comment="블로그 화면 구성 구현">
+      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/config/WebSecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/controller/UserApiController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/controller/UserViewController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dao/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dto/AddUserRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/repository/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/service/UserDetailService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/signup.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/SpringBootDeveloperApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/SpringBootDeveloperApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dao/Article.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dao/Article.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dto/ArticleResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/me/ming/springdeveloper/dto/ArticleResponse.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/data.sql" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/data.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/articleList.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/articleList.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,18 +46,18 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="JUnit5 Test Class" />
-        <option value="Interface" />
         <option value="Kotlin Class" />
+        <option value="JavaScript File" />
+        <option value="Interface" />
         <option value="Class" />
         <option value="HTML File" />
-        <option value="JavaScript File" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="chapter6" />
+        <entry key="$PROJECT_DIR$" value="chapter7" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -123,7 +122,7 @@
     &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
     &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
     &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;chapter7&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;chapter8&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
@@ -336,7 +335,12 @@
       <workItem from="1778724501551" duration="6394000" />
       <workItem from="1779165974749" duration="484000" />
       <workItem from="1779166469549" duration="7909000" />
-      <workItem from="1779775371741" duration="2101000" />
+      <workItem from="1779775371741" duration="3933000" />
+      <workItem from="1779781608810" duration="193000" />
+      <workItem from="1779933367874" duration="1684000" />
+      <workItem from="1779935207355" duration="4457000" />
+      <workItem from="1780380030464" duration="6363000" />
+      <workItem from="1780537890828" duration="4792000" />
     </task>
     <task id="LOCAL-00001" summary="init: Spring Boot project setup, controller test">
       <option name="closed" value="true" />
@@ -378,7 +382,15 @@
       <option name="project" value="LOCAL" />
       <updated>1776751946708</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="블로그 화면 구성 구현">
+      <option name="closed" value="true" />
+      <created>1779777571624</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1779777571624</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -401,6 +413,7 @@
     <MESSAGE value="JUnit 테스트 실습 코드 추가" />
     <MESSAGE value="JPARepository 실습 및 테스트 코드 추가" />
     <MESSAGE value="블로그 API(CRUD) 구현" />
-    <option name="LAST_COMMIT_MESSAGE" value="블로그 API(CRUD) 구현" />
+    <MESSAGE value="블로그 화면 구성 구현" />
+    <option name="LAST_COMMIT_MESSAGE" value="블로그 화면 구성 구현" />
   </component>
 </project>
