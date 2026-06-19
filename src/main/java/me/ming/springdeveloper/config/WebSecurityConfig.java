@@ -44,7 +44,8 @@ public class WebSecurityConfig {
                         .requestMatchers(
                                 PathPatternRequestMatcher.withDefaults().matcher("/login"),
                                 PathPatternRequestMatcher.withDefaults().matcher("/signup"),
-                                PathPatternRequestMatcher.withDefaults().matcher("/user")
+                                PathPatternRequestMatcher.withDefaults().matcher("/user"),
+                                PathPatternRequestMatcher.withDefaults().matcher("/api/**")
                         ).permitAll()
                         .anyRequest().authenticated())
                 .formLogin(form -> form.loginPage("/login")
@@ -54,6 +55,7 @@ public class WebSecurityConfig {
                 .csrf(AbstractHttpConfigurer::disable)
                 .build();
     }
+
     @Bean
     public AuthenticationManager authenticationManager(HttpSecurity http,
                                                        BCryptPasswordEncoder bCryptPasswordEncoder,
